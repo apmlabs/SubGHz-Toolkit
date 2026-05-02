@@ -1,16 +1,19 @@
-# SubGHz Toolkit (pre-built for Flipper Zero 1.4.3)
+# SubGHz Toolkit (pre-built for Flipper Zero)
 
 Reverse engineer Flipper Zero SubGHz protocols and decrypt KeeLoq manufacturer codes.
 
 **Original author**: [RocketGod](https://github.com/RocketGod-git/RocketGods-SubGHz-Toolkit)
 
-## Pre-built .fap
+## Pre-built .fap files
 
-`dist/tester.fap` — built against official Flipper Zero firmware **1.4.3** (API 87.1).
+| File | Firmware | API |
+|------|----------|-----|
+| `dist/tester.fap` | Official 1.4.3 | 87.1 |
+| `dist/tester_unleashed.fap` | Unleashed unlshd-086 | 87.6 |
 
 ## Install
 
-1. Download `dist/tester.fap`
+1. Download the correct .fap for your firmware
 2. Copy to Flipper SD card: `apps/SubGhz/tester.fap`
 3. Open from Flipper menu: Apps → Sub-GHz → tester
 
@@ -18,24 +21,7 @@ Reverse engineer Flipper Zero SubGHz protocols and decrypt KeeLoq manufacturer c
 
 - Shows SubGHz protocol implementation details
 - Decrypts KeeLoq manufacturer codes using the Flipper's hardware secure enclave
-- Exports decrypted keys to SD card
-
-## Building from source
-
-```bash
-# Clone official Flipper firmware
-git clone --branch 1.4.3 https://github.com/flipperdevices/flipperzero-firmware.git
-cd flipperzero-firmware
-git submodule update --init
-
-# Copy this app
-mkdir -p applications_user/subghz_toolkit
-cp subghz_toolkit.c application.fam subghz_toolkit.png applications_user/subghz_toolkit/
-
-# Build
-./fbt fap_tester
-# Output: build/f7-firmware-D/.extapps/tester.fap
-```
+- Exports decrypted keys to SD card as `keeloq_mfcodes_user`
 
 ## License
 
