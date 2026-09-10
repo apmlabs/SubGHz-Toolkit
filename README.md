@@ -26,3 +26,8 @@ Reverse engineer Flipper Zero SubGHz protocols and decrypt KeeLoq manufacturer c
 ## License
 
 GPL-3.0 — see [LICENSE](LICENSE)
+
+
+## Codex development
+
+Start Codex in this directory. [AGENTS.md](AGENTS.md) defines the project role; [PROGRESS.md](PROGRESS.md) is the current handover and work log; [.codex/knowledge/INDEX.md](.codex/knowledge/INDEX.md) indexes detailed inherited knowledge. Original history and Kiro skills remain preserved.
